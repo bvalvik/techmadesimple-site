@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech Made Simple — Plain-Spoken Tech Help</title>
+<meta name="description" content="Short, practical how-to articles and videos that make technology easy to understand. No jargon, no sales pitch.">
+<meta property="og:title" content="Tech Made Simple">
+<meta property="og:description" content="Short, practical how-to articles and videos that make technology easy to understand.">
+<meta property="og:image" content="/banner.jpg">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="hero">
+  <img src="/banner.jpg" alt="Tech Made Simple" class="banner">
+  <div class="hero-inner">
+    <p class="kicker">Tech Made Simple</p>
+    <h1>Technology explained without the jargon.</h1>
+    <p class="lede">Short how-to articles and videos on the things people actually get stuck on —
+      passwords, phones, QR codes, and the settings nobody ever explains.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="/how-tos/">Browse how-to articles</a>
+      <a class="btn btn-ghost" href="/videos/">Watch the videos</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="cards" aria-label="What you will find here">
+    <a class="card" href="/how-tos/">
+      <span class="card-icon" aria-hidden="true">📘</span>
+      <h2>How-to articles</h2>
+      <p>Step-by-step written guides with real screenshots — each one printable or downloadable
+        as a PDF you can keep.</p>
+      <span class="card-link">See the articles →</span>
+    </a>
+
+    <a class="card" href="/videos/">
+      <span class="card-icon" aria-hidden="true">▶️</span>
+      <h2>Videos</h2>
+      <p>Every guide has a walk-through on video, for when reading isn't the easy way to learn.</p>
+      <span class="card-link">See the videos →</span>
+    </a>
+
+    <a class="card" href="mailto:help@techmadesimple.help">
+      <span class="card-icon" aria-hidden="true">✉️</span>
+      <h2>Ask a question</h2>
+      <p>Stuck on something that isn't covered yet? Send it in — questions become the next
+        article.</p>
+      <span class="card-link">Email help@techmadesimple.help →</span>
+    </a>
+  </section>
+
+  <section class="signup" id="signup">
+    <h2>Get access to the how-to articles</h2>
+    <p class="signup-lede">Enter your first name and email address. You'll get access to every
+      how-to article on this site — the same sign-in as Follower Hub, so you only do this once.</p>
+    <form id="signup-form" novalidate>
+      <div class="row">
+        <label for="first_name">First name</label>
+        <input id="first_name" name="first_name" type="text" autocomplete="given-name" required maxlength="60">
+      </div>
+      <div class="row">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254">
+      </div>
+      <div class="honey" aria-hidden="true">
+        <label for="website">Website</label>
+        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <label class="check">
+        <input id="consent" name="consent" type="checkbox" value="yes">
+        <span>Email me occasional plain-English tech tips. No spam, unsubscribe any time.</span>
+      </label>
+      <button class="btn btn-primary" type="submit">Get access</button>
+      <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="fine-print">Your address is only used to send the tips you asked for. You can have it
+      deleted at any time by emailing <a href="mailto:help@techmadesimple.help">help@techmadesimple.help</a>.</p>
+  </section>
+
+  <section class="about">
+    <h2>Why this exists</h2>
+    <p>Most tech guides are written by people who already know the answer and assume you do too.
+      These are written the other way round: every screen named, every step shown, and nothing
+      skipped because it seemed obvious.</p>
+    <p>If a setting is dangerous to change, you'll be told why. If a company wants your data, you'll
+      be told that too — plainly.</p>
+  </section>
+</main>
+
+<footer>
+  <p class="footer-brand">Tech Made Simple</p>
+  <nav aria-label="Footer">
+    <a href="/how-tos/">How-tos</a>
+    <a href="/videos/">Videos</a>
+    <a href="mailto:help@techmadesimple.help">Contact</a>
+  </nav>
+  <p class="fine">© <span id="yr">2026</span> Tech Made Simple</p>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="/assets/gate.js" defer></script>
+</body>
+</html>

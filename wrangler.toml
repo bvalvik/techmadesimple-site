@@ -1,0 +1,11 @@
+name = "techmadesimple-site"
+compatibility_date = "2026-11-25"
+pages_build_output_dir = "public"
+
+# Same subscriber list as Follower Hub: one signup covers both sites.
+# Declared here because a Git-connected Pages project rebuilds its bindings
+# from this file — a binding added only in the dashboard is wiped by the next build.
+[[d1_databases]]
+binding = "DB"
+database_name = "follower-hub"
+database_id = "dccab884-8dbb-4c14-84af-c0d8759d2638"
