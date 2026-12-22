@@ -106,6 +106,18 @@ body { background: var(--paper); }
 /* Wide screenshots (desktop browser windows) need to stay readable, unlike phone shots. */
 .article img.howto-wide { width: 100%; max-width: 560px; }
 .article .sbs img.howto-wide { max-width: 380px; }
+/* Video strip at the top of an article: the video thumbnail plus a link to watch it. */
+.article .article-video {
+  display: flex; align-items: center; gap: 0.9rem;
+  margin: 1.1rem 0 1.6rem; padding: 0.7rem 0.9rem;
+  border: 1px solid var(--rule); border-radius: 8px;
+}
+.article img.article-video-thumb {
+  display: block; width: 87px; height: auto; margin: 0;
+  border: 1px solid var(--rule); border-radius: 6px;
+}
+.article .article-video-line { margin: 0; font-size: 0.95rem; }
+.article .article-video-line a { font-weight: 600; }
 
 @media (max-width: 560px) {
   .article .sbs { gap: 0.6rem; }
@@ -121,6 +133,8 @@ body { background: var(--paper); }
   .article img.howto-shot { width: 2.5in; }
   .article img.howto-wide { width: 5in; }
   .article .sbs img.howto-wide { width: 3in; }
+  .article img.article-video-thumb { width: 0.95in; }
+  .article .article-video { break-inside: avoid; page-break-inside: avoid; }
   .article img.howto-banner { width: 2in; }
   .article a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; color: #444; }
   @page { margin: 0.6in; }
