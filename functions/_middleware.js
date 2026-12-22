@@ -27,7 +27,15 @@ export async function onRequest(context) {
   headers.set("referrer-policy", "strict-origin-when-cross-origin");
   headers.set("x-frame-options", "DENY");
   headers.set("permissions-policy", "geolocation=(), microphone=(), camera=(), interest-cohort=()");
-  if (!path.startsWith("/assets/")) {
+  if (path.startsWith("/assets/")) {
+    // Versioned URLs (?v=<content hash>) can be cached hard; anything else revalidates.
+    headers.set(
+      "cache-control",
+      url.searchParams.has("v")
+        ? "public, max-age=31536000, immutable"
+        : "public, max-age=0, must-revalidate"
+    );
+  } else {
     headers.set("cache-control", "no-store");
   }
   return new Response(res.body, { status: res.status, headers });
