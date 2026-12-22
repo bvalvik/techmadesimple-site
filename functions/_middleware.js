@@ -10,7 +10,15 @@ const GATED = [/^\/how-tos(\/|$)/];
 export async function onRequest(context) {
   const { request, next, env } = context;
   const url = new URL(request.url);
-  const path = url.pathname;
+
+  // Collapse repeated slashes before anything else. Pages resolves `//how-tos/...` to the same
+  // file, but the gate regex below only matches a single leading slash — so a doubled or tripled
+  // slash used to serve gated articles (and their images) to anonymous visitors. Send those URLs
+  // to the canonical path and gate that instead.
+  const path = url.pathname.replace(/\/{2,}/g, "/");
+  if (path !== url.pathname) {
+    return redirect(path + (url.search || ""));
+  }
 
   if (GATED.some((re) => re.test(path))) {
     const user = await currentUser(request, env);
