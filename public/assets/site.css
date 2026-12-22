@@ -30,8 +30,11 @@ body {
 .hero .banner {
   display: block;
   width: 100%;
-  max-width: 1100px;
+  max-width: 1440px;
   height: auto;
+  max-height: 2.4in;      /* keep the banner to roughly 2-3 inches tall */
+  object-fit: cover;
+  object-position: center;
   margin: 0 auto;
 }
 .btn {
