@@ -73,7 +73,8 @@ main { max-width: 1040px; margin: 0 auto; padding: 2.2rem 1.25rem 1rem; }
   transition: box-shadow 0.15s ease, transform 0.15s ease;
 }
 .card:hover { box-shadow: 0 6px 22px rgba(20,24,31,0.09); transform: translateY(-2px); }
-.card-icon { font-size: 1.6rem; display: block; margin-bottom: 0.5rem; }
+.card-icon { display: block; margin-bottom: 0.55rem; color: var(--navy); line-height: 0; }
+.card-icon .ico { display: block; }
 .card h2 { margin: 0 0 0.5rem; font-size: 1.2rem; color: var(--navy); }
 .card p { margin: 0 0 1rem; color: var(--muted); font-size: 0.97rem; }
 .card-link { font-weight: 600; color: #0b62b3; font-size: 0.93rem; }

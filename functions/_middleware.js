@@ -16,7 +16,7 @@ export async function onRequest(context) {
     const user = await currentUser(request, env);
     if (!user) {
       const back = encodeURIComponent(path + (url.search || ""));
-      return redirect(`/?signin=1&next=${back}`);
+      return redirect(`/signin?next=${back}`);
     }
   }
 

@@ -37,9 +37,10 @@
         msg.textContent = out.error || 'Something went wrong. Please try again.';
         msg.classList.add('err');
       } else {
-        msg.textContent = out.returning ? 'Welcome back — taking you to the articles…' : 'You are in — taking you to the articles…';
+        msg.textContent = out.returning ? 'Welcome back — opening the articles…' : 'You are in — opening the articles…';
         msg.classList.add('ok');
-        window.location.href = out.next || '/how-tos/';
+        const want = new URLSearchParams(window.location.search).get('next');
+        window.location.href = (want && want.startsWith('/') && !want.startsWith('//')) ? want : (out.next || '/how-tos/');
         return;
       }
     } catch {

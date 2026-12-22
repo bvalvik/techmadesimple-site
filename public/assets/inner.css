@@ -25,3 +25,52 @@ body { background: var(--paper); }
   background: #fff; border: 1px dashed var(--rule); border-radius: 8px;
   padding: 2rem 1.4rem; text-align: center; color: var(--muted);
 }
+
+/* ---------- videos ---------- */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 1.4rem 0 2.4rem;
+}
+.inner:has(.video-grid) { max-width: 1060px; }
+.video-card {
+  display: flex; flex-direction: column;
+  background: #fff; border: 1px solid var(--rule); border-radius: 10px;
+  overflow: hidden; text-decoration: none; color: var(--ink);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+a.video-card:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(11,27,51,0.12); }
+.video-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--navy); }
+.video-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.video-thumb .play {
+  position: absolute; inset: 0; margin: auto;
+  width: 62px; height: 44px; border-radius: 10px;
+  background: rgba(0,0,0,0.72); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.15rem; padding-left: 3px;
+}
+a.video-card:hover .play { background: #c8102e; }
+.video-meta { display: block; padding: 0.9rem 1rem 1.1rem; }
+.video-title { display: block; font-weight: 700; color: var(--navy); line-height: 1.3; margin-bottom: 0.4rem; }
+.video-sub { display: block; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+.video-cta { display: block; margin-top: 0.7rem; font-size: 0.88rem; font-weight: 600; color: var(--gold-dk, #8a6d0b); }
+.video-card.is-soon { opacity: 1; }
+.soon-thumb {
+  display: flex; align-items: center; justify-content: center;
+  background: repeating-linear-gradient(45deg, #0b1b33, #0b1b33 12px, #12233f 12px, #12233f 24px);
+}
+.soon-badge {
+  background: var(--gold); color: #2a1e00; font-weight: 700; font-size: 0.78rem;
+  letter-spacing: 0.1em; text-transform: uppercase; padding: 0.35rem 0.7rem; border-radius: 999px;
+}
+.series-heading { margin: 2.2rem 0 0.6rem; color: var(--navy); font-size: 1.35rem; }
+.video-note { color: var(--muted); font-size: 0.93rem; margin-top: 0.4rem; }
+
+/* ---------- sign-in page ---------- */
+.inner.narrow { max-width: 560px; }
+.inner .signup { margin-top: 0.4rem; }
+.back-link { margin-top: 1.6rem; font-size: 0.93rem; }
+.inner a { color: var(--navy); text-decoration-color: var(--gold); text-underline-offset: 2px; }
+.inner a:hover { color: #0b62b3; }
+.fine-print a, .back-link a { color: var(--navy); }

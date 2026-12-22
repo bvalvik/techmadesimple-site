@@ -21,7 +21,7 @@
 <main>
   <section class="cards" aria-label="What you will find here">
     <a class="card" href="/how-tos/">
-      <span class="card-icon" aria-hidden="true">📘</span>
+      <svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 7.5h7M8 11h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
       <h2>How-to articles</h2>
       <p>Step-by-step written guides with real screenshots — each one printable or downloadable
         as a PDF you can keep.</p>
@@ -29,47 +29,19 @@
     </a>
 
     <a class="card" href="/videos/">
-      <span class="card-icon" aria-hidden="true">▶️</span>
+      <svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 9.3v5.4l4.6-2.7z" fill="currentColor"/></svg>
       <h2>Videos</h2>
       <p>Every guide has a walk-through on video, for when reading isn't the easy way to learn.</p>
       <span class="card-link">See the videos →</span>
     </a>
 
     <a class="card" href="mailto:help@techmadesimple.help">
-      <span class="card-icon" aria-hidden="true">✉️</span>
+      <svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 7.2 12 13l8.5-5.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
       <h2>Ask a question</h2>
       <p>Stuck on something that isn't covered yet? Send it in — questions become the next
         article.</p>
       <span class="card-link">Email help@techmadesimple.help →</span>
     </a>
-  </section>
-
-  <section class="signup" id="signup">
-    <h2>Get access to the how-to articles</h2>
-    <p class="signup-lede">Enter your first name and email address. You'll get access to every
-      how-to article on this site — the same sign-in as Follower Hub, so you only do this once.</p>
-    <form id="signup-form" novalidate>
-      <div class="row">
-        <label for="first_name">First name</label>
-        <input id="first_name" name="first_name" type="text" autocomplete="given-name" required maxlength="60">
-      </div>
-      <div class="row">
-        <label for="email">Email address</label>
-        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254">
-      </div>
-      <div class="honey" aria-hidden="true">
-        <label for="website">Website</label>
-        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
-      </div>
-      <label class="check">
-        <input id="consent" name="consent" type="checkbox" value="yes">
-        <span>Email me occasional plain-English tech tips. No spam, unsubscribe any time.</span>
-      </label>
-      <button class="btn btn-primary" type="submit">Get access</button>
-      <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
-    </form>
-    <p class="fine-print">Your address is only used to send the tips you asked for. You can have it
-      deleted at any time by emailing <a href="mailto:help@techmadesimple.help">help@techmadesimple.help</a>.</p>
   </section>
 
   <section class="about">
@@ -93,6 +65,5 @@
 </footer>
 
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
-<script src="/assets/gate.js" defer></script>
 </body>
 </html>
