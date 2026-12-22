@@ -30,8 +30,8 @@ body { background: var(--paper); }
 .video-list { list-style: none; padding: 0; margin: 1.4rem 0 2.2rem; display: flex; flex-direction: column; gap: 1.7rem; }
 .video-row { display: flex; gap: 1.2rem; align-items: flex-start; }
 .video-thumb {
-  flex: 0 0 192px;            /* about 2 inches at 96 dpi */
-  width: 192px;
+  flex: 0 0 29px;             /* ~15% of the previous 192 px */
+  width: 29px;
   aspect-ratio: 16 / 9;       /* same shape as the YouTube thumbnail */
   position: relative; display: block;
   border-radius: 8px; overflow: hidden; background: var(--navy);
@@ -39,30 +39,32 @@ body { background: var(--paper); }
 .video-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .video-thumb .play {
   position: absolute; inset: 0; margin: auto;
-  width: 40px; height: 28px; border-radius: 6px;
-  background: rgba(0,0,0,0.72); color: #fff;
+  width: 100%; height: 100%; border-radius: 0;
+  background: rgba(0,0,0,0.55); color: #fff;
   display: flex; align-items: center; justify-content: center;
-  font-size: 0.8rem; padding-left: 2px;
+  font-size: 0.55rem; padding-left: 1px;
 }
 a.video-thumb:hover .play { background: #c8102e; }
 .video-meta { flex: 1 1 auto; min-width: 0; }
 .video-title { margin: 0 0 0.4rem; font-size: 1.08rem; line-height: 1.3; color: var(--navy); }
 .video-sub { margin: 0 0 0.45rem; color: var(--muted); font-size: 0.94rem; line-height: 1.55; }
 .video-cta { margin: 0; font-size: 0.85rem; font-weight: 600; color: #8a6d0b; }
-.soon-thumb {
-  display: flex; align-items: center; justify-content: center;
-  background: repeating-linear-gradient(45deg, #0b1b33, #0b1b33 10px, #12233f 10px, #12233f 20px);
+.soon-pill {
+  display: inline-block; vertical-align: middle;
+  background: var(--gold); color: #2a1e00; font-weight: 700;
+  font-size: 0.62rem; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 0.18rem 0.5rem; border-radius: 999px; margin-left: 0.4rem;
 }
 .soon-badge {
-  background: var(--gold); color: #2a1e00; font-weight: 700; font-size: 0.62rem;
-  letter-spacing: 0.08em; text-transform: uppercase; padding: 0.28rem 0.5rem; border-radius: 999px;
-  text-align: center; line-height: 1.2;
+  background: var(--gold); color: #2a1e00; font-weight: 700; font-size: 0.5rem;
+  letter-spacing: 0; text-transform: none; padding: 0.1rem 0.15rem; border-radius: 3px;
+  text-align: center; line-height: 1.1; overflow: hidden;
 }
 .series-heading { margin: 2.4rem 0 0.6rem; color: var(--navy); font-size: 1.35rem; }
 .video-note { color: var(--muted); font-size: 0.93rem; margin-top: 0.4rem; }
 @media (max-width: 560px) {
   .video-row { flex-direction: column; gap: 0.7rem; }
-  .video-thumb { flex: 0 0 auto; width: min(192px, 100%); }
+  .video-thumb { flex: 0 0 auto; width: 29px; }
 }
 
 /* ---------- sign-in page ---------- */
